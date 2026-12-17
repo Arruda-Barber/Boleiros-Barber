@@ -10,7 +10,7 @@
 1. Abra Settings do repositório.
 2. Entre em Pages.
 3. Em Build and deployment, escolha Deploy from a branch.
-4. Selecione `main` e a pasta `/ (root)), salve.
+4. Selecione `main` e a pasta `/ (root)`, e salve.
 5. Aguarde a publicação e use o endereço mostrado na tela Pages.
 
 ## Criar o primeiro acesso (Deniel)
@@ -39,8 +39,9 @@ values
 - Colaboradores ativos podem operar a agenda interna.
 - Financeiro exige autorização do proprietário.
 - Catálogo de serviços e planos é alterado apenas pelo proprietário.
-- Comissões só podem ser registradas pelo proprietário e o banco valida 60% profissional / 40% barbearia para profissionais ativos com perfil de barbeiro.
+- Ao lançar uma entrada com categoria `Serviço` atribuída a Iago, o banco gera a comissão de 60% para Iago e 40% para a barbearia; ao vender plano mensal para Iago, a comissão é gerada no recebimento. O banco bloqueia comissão automática para Deniel.
 - Usuários não podem criar ou elevar o próprio perfil.
+- Venda de plano, registro de utilização e movimentação de estoque usam operações atômicas no banco para evitar lançamentos parciais.
 - A chave service-role nunca deve ser usada no frontend.
 
 ## Antes do uso real
